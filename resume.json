@@ -239,10 +239,10 @@
             "name": "AI & Agents",
             "level": "Intermediate",
             "keywords": [
-                "Agentic Coding",
+                "Agentic coding",
                 "Model Context Protocol",
-                "Tool Calling",
-                "Local LLM Deployment"
+                "Tool calling",
+                "Local LLM deployment"
             ]
         }
     ],
