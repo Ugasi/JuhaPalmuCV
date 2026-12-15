@@ -43,7 +43,7 @@
             "startDate": "2025-11",
             "endDate": "2026-04",
             "highlights": [
-                "Developed internal tooling and environments for Suomalainen Book Store",
+                "Developed internal tooling and environments for Suomalainen Kirjakauppa",
                 "Backend development using .NET stack in Azure and UpCloud"
             ],
             "summary": "Backend development with cloud and CI/CD"
